@@ -7,13 +7,13 @@
       "link": "https://whatsapp.com/channel/0029VbCA83v65yDIc0vIDm0c",
       "frequency": "always",
       "id": "",
-      "maxShows": 5,
+      "maxShows": 3,
       "startDate": "",
       "endDate": "",
       "audience": "all",
       "days": [],
       "action": "",
-      "stopAfterClick": false
+      "stopAfterClick": true
     },
     {
       "enabled": true,
