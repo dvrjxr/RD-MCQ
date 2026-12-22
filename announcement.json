@@ -5,17 +5,17 @@
       "enabled": true,
       "image": "https://res.cloudinary.com/oganxbow/image/upload/v1797918182/y6bd6a1xzauoddjfg6g5.webp",
       "link": "https://whatsapp.com/channel/0029VbCA83v65yDIc0vIDm0c",
-      "frequency": "daily",
+      "frequency": "always",
       "id": "",
-      "maxShows": 3,
+      "maxShows": 5,
       "startDate": "",
       "endDate": ""
     },
     {
-      "enabled": false,
+      "enabled": true,
       "image": "https://res.cloudinary.com/oganxbow/image/upload/v1797917281/ubhqvs1ibvfgqxkerjim.webp",
       "link": "https://whatsapp.com/channel/0029VbCA83v65yDIc0vIDm0c",
-      "frequency": "once"
+      "frequency": "daily"
     }
   ]
 }
