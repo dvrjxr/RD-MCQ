@@ -2,17 +2,12 @@
   "enabled": true,
   "campaigns": [
     {
-      "enabled": false,
-      "image": "https://res.cloudinary.com/oganxbow/image/upload/v1797918182/y6bd6a1xzauoddjfg6g5.webp",
-      "link": "https://whatsapp.com/channel/0029VbCA83v65yDIc0vIDm0c",
-      "frequency": "always",
-      "id": "",
-      "maxShows": 3,
-      "startDate": "",
-      "endDate": "",
-      "audience": "all",
-      "days": [],
-      "action": "",
+      "enabled": true,
+      "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798471183/gpoptlyvmhymrcikevq2.jpg",
+      "action": "shop",
+      "frequency": "once",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-31",
       "stopAfterClick": true
     },
     {
@@ -21,25 +16,6 @@
       "link": "https://whatsapp.com/channel/0029VbCA83v65yDIc0vIDm0c",
       "frequency": "daily",
       "stopAfterClick": true
-    },
-    {
-      "enabled": false,
-      "image": "",
-      "audience": "free",
-      "action": "prime",
-      "frequency": "daily",
-      "maxShows": 3,
-      "stopAfterClick": true
-    },
-    {
-      "enabled": false,
-      "image": "",
-      "audience": "all",
-      "days": [
-        "Sunday"
-      ],
-      "frequency": "daily",
-      "action": "review"
     }
   ]
 }
