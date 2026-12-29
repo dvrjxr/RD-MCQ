@@ -3,6 +3,13 @@
   "campaigns": [
     {
       "enabled": true,
+      "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798552705/txklqndlqmbb5s02ypao.jpg",
+      "frequency": "once",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01"
+    },
+    {
+      "enabled": true,
       "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798471183/gpoptlyvmhymrcikevq2.jpg",
       "action": "shop",
       "frequency": "once",
@@ -11,7 +18,7 @@
       "stopAfterClick": true
     },
     {
-      "enabled": true,
+      "enabled": false,
       "image": "https://res.cloudinary.com/oganxbow/image/upload/v1797917281/ubhqvs1ibvfgqxkerjim.webp",
       "link": "https://whatsapp.com/channel/0029VbCA83v65yDIc0vIDm0c",
       "frequency": "daily",
