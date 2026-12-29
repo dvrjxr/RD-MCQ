@@ -3,7 +3,14 @@
   "campaigns": [
     {
       "enabled": true,
-      "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798552705/txklqndlqmbb5s02ypao.jpg",
+      "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798558945/rjn7cdtzyyw8gtuzgg1p.jpg",
+      "frequency": "once",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01"
+    },
+    {
+      "enabled": true,
+      "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798558854/otcpq9jzu8tgax3uypqj.jpg",
       "frequency": "once",
       "startDate": "2027-01-01",
       "endDate": "2027-01-01"
@@ -13,7 +20,7 @@
       "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798471183/gpoptlyvmhymrcikevq2.jpg",
       "action": "shop",
       "frequency": "once",
-      "startDate": "2027-01-01",
+      "startDate": "2027-01-02",
       "endDate": "2027-01-31",
       "stopAfterClick": true
     },
