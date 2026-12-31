@@ -4,14 +4,14 @@
     {
       "enabled": true,
       "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798558945/rjn7cdtzyyw8gtuzgg1p.jpg",
-      "frequency": "once",
+      "frequency": "always",
       "startDate": "2027-01-01",
       "endDate": "2027-01-01"
     },
     {
       "enabled": true,
       "image": "https://res.cloudinary.com/oganxbow/image/upload/v1798558854/otcpq9jzu8tgax3uypqj.jpg",
-      "frequency": "once",
+      "frequency": "always",
       "startDate": "2027-01-01",
       "endDate": "2027-01-01"
     },
